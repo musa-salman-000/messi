@@ -8,9 +8,6 @@
  height: 80vh;
   background-repeat: no-repeat;
   background-size: cover;
-  width: 100%;
-   background-color:red;
-  height: 768px;
   display: flex;
   align-items: center;
   opacity: 50%
@@ -284,3 +281,7 @@ color: #FFFFFF;
   width: 170px;
   height: 35px;
 }
+/* @media screen and{max-width: 768px;} {
+  
+} 
+   */
