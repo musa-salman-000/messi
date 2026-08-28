@@ -1,0 +1,384 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+.holder-first {
+ background-color: #4513FB;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.first {
+  
+  padding: 20px 0px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 85%;
+  gap: 20px;
+}
+
+.nav-links {
+  display: flex;
+  justify-content: space-between;
+  gap: 45px;
+  align-items: center;
+}
+
+.nav-a {
+  display: flex;
+  gap: 10px;
+}
+
+.nav-a a {
+  color: #FFFFFF;
+  font-size: 18px;
+  text-decoration: none;
+  align-items: center;
+
+
+}
+.nav-links button{
+  padding: 10px 40px;
+  background-color: #000000;
+  color: #FFFFFF;
+  border: none;
+  border-radius: 5px;
+  
+  
+}
+
+.hero-box {
+  background-image: url("./images/messi.png\ 1\ \(1\).png");
+  height: 80vh;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.overlay {
+  background-color: #d9d9d988;
+  height: 100%;
+  display: flex;
+  align-items: center;
+}
+
+.overlay h1 {
+  color: #FFFFFF;
+  width: 85%;
+  font-size: 50px;
+}
+
+.holding1 {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  width: 85%;
+  margin-top: 53px;
+  
+}
+
+.section-1 {
+  width: 30%;
+  line-height: 1.7;
+}
+
+.section img {
+  width: 60%;
+
+}
+
+.sect {
+  display: flex;
+  justify-content: center;
+}
+.fish{
+  background-color: #D9D9D9;
+  display: flex;
+  justify-content: space-between;
+  margin-top: 40px;
+  padding: 30px 10px;
+  width: 85%;
+}
+.six{
+  display: flex;
+  justify-content: center;
+}
+.body1{
+  display: flex;
+  /* align-items: center; */
+  justify-content: center;
+  gap: 26px;
+  margin-top: 124px;
+
+}
+.body2{
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+.body1 img{
+  width: 1075px;
+  
+}
+.body2 h3{
+  font-weight: bold;
+  font-size: 27px;
+}
+.body2 p{
+  line-height:normal;
+}
+
+.section3-1 {
+  background-color: #EE9C30;
+  width: 301px;
+  padding: 21px;
+  height: 327px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 40px;
+  /* border: solid 1px #000000; */
+  border-style: solid;
+  border-color: #000000;
+  border-width: 2px;
+}
+
+.section3-1 P {
+  text-align: center;
+  color: white;
+}
+.section3-2 {
+  background-color: #DF14D8;
+  width: 301px;
+  padding: 21px;
+  height: 327px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 40px;
+  /* border: solid 1px #000000; */
+  border-style: solid;
+  border-color: #000000;
+  border-width: 2px;
+}
+
+.section3-2 P {
+  text-align: center;
+  color: white;
+}
+.section3-3 {
+  background-color: #389457;
+  width: 301px;
+  padding: 21px;
+  height: 327px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 40px;
+  /* border: solid 1px #000000; */
+  border-style: solid;
+  border-color: #000000;
+  border-width: 2px;
+}
+
+.section3-3 P {
+  text-align: center;
+  color: white;
+}
+
+.section3 {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 100px;
+  /* background-color: yellow; */
+  width: 80%;
+}
+
+.section-3-holder {
+  /* background-color: red; */
+  display: flex;
+  justify-content: center;
+}
+.dimeji {
+  background-color: #2F2C31;
+  display: flex;
+  justify-content: space-between;
+  width: 80%;
+  padding: 40px 0px;
+
+}
+
+.daniel {
+  width: 203px;
+  padding: 0px 20px;
+  /* margin: 20px; */
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+
+}
+
+.daniel p {
+  color: white;
+}
+.icon-1{
+  font-size: 25px;
+  color: white;
+
+}
+.daniel img{
+  text-align: center;
+}
+
+
+.danimg{
+   display: flex;
+   justify-content: center;
+   
+}
+.prosper{
+  color: #FFFFFF;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.sit h4{
+  font-size:18px;
+  font-weight: bold;
+}
+.cat a{
+  color: #FFFFFF;
+  text-decoration: none;
+  font-size: 16px;
+}
+.cat{
+display: flex;
+flex-direction: column;
+gap: 15px;
+}
+.joshua{
+  color: #FFFFFF;
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+  
+}
+.joshua2-1{
+  display: flex; 
+  gap: 5px;
+   
+}
+.ic{
+  font-size: 20px;
+}
+
+.nathan {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 231px;
+}
+
+.nathan h4 {
+  font-size:18px;
+  font-weight: bold;
+  color: #FFFFFF;
+}
+
+.nathan p {
+  color: white;
+}
+
+.nathan-input-button {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.nathan-input {
+  padding: 9px;
+  width: 211px;
+  background-color: transparent;
+  border-style: solid;
+  border-color: white;
+  border-width: 1px;
+  outline: none;
+}
+
+.nathan-input-button button {
+  padding: 8px 34px;
+  background-color: transparent;
+  border: #FFFFFF 1px solid;
+  color: #FFFFFF;
+}
+
+.salman {
+  display: flex;
+  gap: 70px;
+}
+
+.footer-holder {
+  background-color: #2F2C31;
+  display: flex;
+  justify-content: center;
+  margin-top: 150px;
+}
+
+
+@media screen and (max-width: 768px) {
+  .section {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .section img {
+    width: 100%;
+  }
+
+  .section-1 {
+    width: 100%;
+  }
+
+  .fish img {
+    width: 60px;
+    height: 60px;
+  }
+
+  .body1 {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .body1 img {
+   width: 400px;
+  }
+  .section3 {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+  .dimeji {
+    display: flex;
+    flex-direction: column;
+  }
+  .salman {
+    display: flex;
+    flex-direction: column;
+  }
+  .daniel {
+    padding: 0px;
+    margin-bottom: 50px;
+  }
+  .nav-links button {
+    display: none;
+  }
+}
